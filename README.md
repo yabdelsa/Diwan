@@ -1,4 +1,5 @@
 # Abu Lamaa — Diwan Translation Workspace
+Vercel Version: https://abulamaa.vercel.app/sign-in
 
 A portfolio prototype for an **English–Arabic translation workspace**, developed with **Next.js, TypeScript, Supabase/PostgreSQL, Clerk, and OpenAI API integration**. The workspace combines a segment editor, translation memory, terminology suggestions, and an AI drafting assistant called **Abu Lamaa**.
 
